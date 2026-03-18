@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://bv477euqjs4nk"]
+
+[ext_resource type="PackedScene" uid="uid://b1qjux6t4hnn" path="res://resourses/dirt_resource.tscn" id="1_cw5gw"]
+[ext_resource type="Texture2D" uid="uid://c8bq8qy2l2rfd" path="res://art/kenney_voxel-pack/PNG/Tiles/mushroom_red.png" id="2_lvnk1"]
+
+[node name="mushroomResource" unique_id=1561529411 instance=ExtResource("1_cw5gw")]
+type_of_block = "mushroom"
+
+[node name="Sprite2D" parent="." index="0" unique_id=1857698876]
+position = Vector2(0, -2)
+texture = ExtResource("2_lvnk1")

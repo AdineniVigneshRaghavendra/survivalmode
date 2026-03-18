@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://66xbbx706gmh"]
+
+[ext_resource type="PackedScene" uid="uid://b1qjux6t4hnn" path="res://resourses/dirt_resource.tscn" id="1_6v460"]
+[ext_resource type="Texture2D" uid="uid://g2iptdcsi76y" path="res://art/kenney_voxel-pack/PNG/Items/seed.png" id="2_83a58"]
+
+[node name="seedResource" unique_id=1561529411 instance=ExtResource("1_6v460")]
+type_of_block = "seed"
+
+[node name="Sprite2D" parent="." index="0" unique_id=1857698876]
+scale = Vector2(0.102, 0.102)
+texture = ExtResource("2_83a58")

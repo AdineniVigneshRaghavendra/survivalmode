@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://de0r5kehm5bib"]
+
+[ext_resource type="PackedScene" uid="uid://b1qjux6t4hnn" path="res://resourses/dirt_resource.tscn" id="1_0kxv8"]
+[ext_resource type="Texture2D" uid="uid://mtgmru77kvwx" path="res://art/kenney_voxel-pack/PNG/Items/axe_iron.png" id="2_5dxe1"]
+
+[node name="axeResource" unique_id=1561529411 instance=ExtResource("1_0kxv8")]
+type_of_block = "axe"
+
+[node name="Sprite2D" parent="." index="0" unique_id=1857698876]
+texture = ExtResource("2_5dxe1")

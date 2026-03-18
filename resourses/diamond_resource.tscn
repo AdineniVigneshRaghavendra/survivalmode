@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://bslshdhtjqti6"]
+
+[ext_resource type="PackedScene" uid="uid://b1qjux6t4hnn" path="res://resourses/dirt_resource.tscn" id="1_l8bet"]
+[ext_resource type="Texture2D" uid="uid://bi4pbiux5ujvc" path="res://art/kenney_voxel-pack/PNG/Items/ore_diamond.png" id="2_nev11"]
+
+[node name="diamondResource" unique_id=1561529411 instance=ExtResource("1_l8bet")]
+type_of_block = "diamond"
+
+[node name="Sprite2D" parent="." index="0" unique_id=1857698876]
+texture = ExtResource("2_nev11")

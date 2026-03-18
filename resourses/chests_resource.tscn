@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://dh2clycejlrsw"]
+
+[ext_resource type="PackedScene" uid="uid://b1qjux6t4hnn" path="res://resourses/dirt_resource.tscn" id="1_f01ax"]
+[ext_resource type="Texture2D" uid="uid://c1qbwt74lhlg" path="res://art/kenney_voxel-pack/PNG/Tiles/wood.png" id="2_jbm1v"]
+
+[node name="chestsResource" unique_id=1561529411 instance=ExtResource("1_f01ax")]
+type_of_block = "chest"
+
+[node name="Sprite2D" parent="." index="0" unique_id=1857698876]
+texture = ExtResource("2_jbm1v")
+
+[node name="ColorRect2" type="ColorRect" parent="Sprite2D" index="0" unique_id=1758042948]
+offset_left = -57.142857
+offset_top = -14.285714
+offset_right = 57.142857
+offset_bottom = 14.285714
+color = Color(0, 0, 0, 1)
+
+[node name="ColorRect" type="ColorRect" parent="Sprite2D" index="1" unique_id=1205034609]
+offset_left = -28.571428
+offset_top = -28.571428
+offset_right = 28.571428
+offset_bottom = 28.571428
+color = Color(1, 1, 0, 1)
+
+[node name="CollisionShape2D" parent="Area2D" parent_id_path=PackedInt32Array(1970071226) index="0" unique_id=1151295319]
+position = Vector2(0, -1)

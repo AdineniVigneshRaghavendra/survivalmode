@@ -51,5 +51,17 @@ func recover():
 		world_map_array = config.get_value("savedData", "world_map_array")
 		saved_hour = config.get_value("savedData", "saved_hour")
 		player_inventory = config.get_value("savedData", "player_inventory")
-		chests_items 
-		
+		chests_items = config.get_value("savedData","chests_items")
+		players_position = config.get_value("savedData","players_position")
+	
+func reset_all_inventories():
+	player_inventory = [["pickaxe", 1],null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null]
+	chests_items = []
+	
+func remove_selected_item():
+	if move_item_one != null and move_item_two == null:
+		if players_position[move_item_one][1] <= 1:
+			player_inventory[move_item_one] = null
+		else:
+			player_inventory[move_item_one][1] -= 1
+		move_item_one = null

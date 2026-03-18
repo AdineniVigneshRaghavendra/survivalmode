@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://crc2c8167jfut"]
+
+[ext_resource type="PackedScene" uid="uid://b1qjux6t4hnn" path="res://resourses/dirt_resource.tscn" id="1_y3elg"]
+[ext_resource type="Texture2D" uid="uid://dc352pu4eocri" path="res://art/kenney_voxel-pack/PNG/Items/ore_ironAlt.png" id="2_neyn7"]
+
+[node name="ironResource" unique_id=1561529411 instance=ExtResource("1_y3elg")]
+type_of_block = "iron"
+
+[node name="Sprite2D" parent="." index="0" unique_id=1857698876]
+texture = ExtResource("2_neyn7")

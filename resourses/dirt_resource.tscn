@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://b1qjux6t4hnn"]
+
+[ext_resource type="Texture2D" uid="uid://bo0bdg2xbbo3n" path="res://art/kenney_voxel-pack/PNG/Tiles/dirt.png" id="1_6lnxp"]
+[ext_resource type="Script" uid="uid://bi12mn70r6cps" path="res://resourses/resource.gd" id="1_swbxi"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_swbxi"]
+size = Vector2(8, 8)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_d6m8y"]
+size = Vector2(12, 12)
+
+[node name="dirtResource" type="CharacterBody2D" unique_id=1561529411]
+script = ExtResource("1_swbxi")
+type_of_block = "dirt"
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1857698876]
+scale = Vector2(0.07, 0.07)
+texture = ExtResource("1_6lnxp")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1180884103]
+shape = SubResource("RectangleShape2D_swbxi")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1970071226]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1151295319]
+shape = SubResource("RectangleShape2D_d6m8y")
+
+[connection signal="area_entered" from="Area2D" to="." method="_on_area_2d_area_entered"]

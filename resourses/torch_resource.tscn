@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://cr5uxo1r5812v"]
+
+[ext_resource type="PackedScene" uid="uid://b1qjux6t4hnn" path="res://resourses/dirt_resource.tscn" id="1_0xb8t"]
+[ext_resource type="Texture2D" uid="uid://c1qbwt74lhlg" path="res://art/kenney_voxel-pack/PNG/Tiles/wood.png" id="2_tflky"]
+[ext_resource type="Texture2D" uid="uid://cj7rjxvfw611h" path="res://art/kenney_voxel-pack/PNG/Tiles/grass1.png" id="3_mdeen"]
+
+[node name="torchResource" unique_id=1561529411 instance=ExtResource("1_0xb8t")]
+type_of_block = "torch"
+
+[node name="Sprite2D" parent="." index="0" unique_id=1857698876]
+position = Vector2(-1, 1)
+rotation = 0.7853982
+scale = Vector2(0.01, 0.043)
+texture = ExtResource("2_tflky")
+
+[node name="Sprite2D" type="Sprite2D" parent="Sprite2D" index="0" unique_id=1434593023]
+clip_children = 2
+position = Vector2(-4.5592365, -129.80371)
+scale = Vector2(3.161319, 1.0273598)
+texture = ExtResource("3_mdeen")
+
+[node name="ColorRect" type="ColorRect" parent="Sprite2D/Sprite2D" index="0" unique_id=87852037]
+offset_left = -48.279274
+offset_top = -12.238785
+offset_right = 58.507057
+offset_bottom = 63.065353
+color = Color(1, 0.4, 0, 1)

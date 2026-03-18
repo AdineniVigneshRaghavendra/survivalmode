@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://btivnm1yxpfsy"]
+
+[ext_resource type="PackedScene" uid="uid://b1qjux6t4hnn" path="res://resourses/dirt_resource.tscn" id="1_imjg4"]
+[ext_resource type="Texture2D" uid="uid://bruotx7uu5ft" path="res://art/kenney_voxel-pack/PNG/Tiles/stone.png" id="2_8ktkn"]
+
+[node name="stoneResource" unique_id=1561529411 instance=ExtResource("1_imjg4")]
+type_of_block = "stone"
+
+[node name="Sprite2D" parent="." index="0" unique_id=1857698876]
+texture = ExtResource("2_8ktkn")

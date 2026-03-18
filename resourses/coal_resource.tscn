@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://dxayd2b8sctpv"]
+
+[ext_resource type="PackedScene" uid="uid://b1qjux6t4hnn" path="res://resourses/dirt_resource.tscn" id="1_xgq73"]
+[ext_resource type="Texture2D" uid="uid://2u34obyafrtc" path="res://art/kenney_voxel-pack/PNG/Items/ore_coal.png" id="2_tsk88"]
+
+[node name="coalResource" unique_id=1561529411 instance=ExtResource("1_xgq73")]
+type_of_block = "coal"
+
+[node name="Sprite2D" parent="." index="0" unique_id=1857698876]
+texture = ExtResource("2_tsk88")

@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://bq2qpx1lbywgl"]
+
+[ext_resource type="PackedScene" uid="uid://b1qjux6t4hnn" path="res://resourses/dirt_resource.tscn" id="1_0qqda"]
+[ext_resource type="Texture2D" uid="uid://ckcuk4c5nj4ux" path="res://art/kenney_voxel-pack/PNG/Items/shovel_iron.png" id="2_10i0i"]
+
+[node name="shovelResource" unique_id=1561529411 instance=ExtResource("1_0qqda")]
+type_of_block = "shovel"
+
+[node name="Sprite2D" parent="." index="0" unique_id=1857698876]
+texture = ExtResource("2_10i0i")
