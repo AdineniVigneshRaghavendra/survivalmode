@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://cto7em05wnjbc"]
+
+[ext_resource type="PackedScene" uid="uid://cpkpg5t0tko8k" path="res://BLOCKS/dirt_block.tscn" id="1_yks7m"]
+[ext_resource type="Texture2D" uid="uid://c8bq8qy2l2rfd" path="res://art/kenney_voxel-pack/PNG/Tiles/mushroom_red.png" id="2_dikod"]
+
+[node name="mushroomBlock" unique_id=557072229 instance=ExtResource("1_yks7m")]
+texture = ExtResource("2_dikod")
+type_of_block = "mushroom"
+
+[node name="Area2D" parent="." index="0" unique_id=1194433026 groups=["plant"]]
+
+[node name="dirt" parent="." index="2" unique_id=1625571697]
+visible = false
+
+[node name="grass" parent="." index="3" unique_id=147343799]
+visible = false

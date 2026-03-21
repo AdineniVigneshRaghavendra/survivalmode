@@ -100,4 +100,19 @@ func _on_timer_getting_hit_timeout():
 func removed_saved_chest():
 	var current_one = -1
 	for chests in global.chests_items:
-		current_one = -1
+		current_one += 1
+		if chests[0] == global_position:
+			global.chests_items.remove_at(current_one)
+			return
+
+
+func _on_area_2d_area_exited(area):
+	if area.is_in_group("none"):
+		$TimerGettingHit.stop()
+		$TimerGettingHit.wait_time = block_health
+
+@warning_ignore("unused_parameter")
+func _process(delta):
+	if type_of_block == "dirt":
+		$Area2DAboveDirt.add_to_group("above_dirt")
+		

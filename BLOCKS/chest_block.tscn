@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://d0ef5jtefct4t"]
+
+[ext_resource type="PackedScene" uid="uid://cpkpg5t0tko8k" path="res://BLOCKS/dirt_block.tscn" id="1_baghy"]
+[ext_resource type="Texture2D" uid="uid://c1qbwt74lhlg" path="res://art/kenney_voxel-pack/PNG/Tiles/wood.png" id="2_gypuu"]
+
+[node name="chestBlock" unique_id=557072229 instance=ExtResource("1_baghy")]
+texture = ExtResource("2_gypuu")
+type_of_block = "chests"
+
+[node name="dirt" parent="." index="2" unique_id=1625571697]
+visible = false
+
+[node name="grass" parent="." index="3" unique_id=147343799]
+visible = false
+
+[node name="ColorRect2" type="ColorRect" parent="." index="6" unique_id=1966590283]
+offset_left = -65.0
+offset_top = -10.0
+offset_right = 64.99997
+offset_bottom = 4.999998
+color = Color(0, 0, 0, 1)
+
+[node name="ColorRect" type="ColorRect" parent="ColorRect2" index="0" unique_id=996648603]
+layout_mode = 0
+offset_left = 44.999992
+offset_top = -9.999999
+offset_right = 84.99999
+offset_bottom = 30.0
+color = Color(1, 1, 0, 1)

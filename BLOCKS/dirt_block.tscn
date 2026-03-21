@@ -18,6 +18,9 @@ texture_filter = 1
 scale = Vector2(0.2, 0.2)
 texture = ExtResource("1_u2fld")
 script = ExtResource("2_54842")
+block_health = 4.0
+lower_block_health = 1.0
+type_of_block = "dirt"
 
 [node name="Area2D" type="Area2D" parent="." unique_id=1194433026 groups=["block"]]
 
@@ -51,6 +54,7 @@ wait_time = 3.0
 one_shot = true
 
 [connection signal="area_entered" from="Area2D" to="." method="_on_area_2d_area_entered"]
+[connection signal="area_exited" from="Area2D" to="." method="_on_area_2d_area_exited"]
 [connection signal="area_entered" from="Area2DAboveDirt" to="." method="_on_area_2d_above_dirt_area_entered"]
 [connection signal="area_exited" from="Area2DAboveDirt" to="." method="_on_area_2d_above_dirt_area_exited"]
 [connection signal="timeout" from="TimerGettingHit" to="." method="_on_timer_getting_hit_timeout"]

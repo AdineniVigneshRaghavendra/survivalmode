@@ -1,0 +1,103 @@
+[gd_scene format=3 uid="uid://dk0v27wrxeny7"]
+
+[ext_resource type="Script" uid="uid://dtp37bd7thv8r" path="res://nature/tree.gd" id="1_6e2gq"]
+[ext_resource type="Texture2D" uid="uid://buyfkv25ajti7" path="res://art/kenney_voxel-pack/PNG/Tiles/trunk_mid.png" id="1_e4ofl"]
+[ext_resource type="Texture2D" uid="uid://vcm64cjhkhag" path="res://art/kenney_voxel-pack/PNG/Tiles/leaves_transparent.png" id="2_6e2gq"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_tvkj5"]
+size = Vector2(130.00002, 245.00003)
+
+[node name="tree" type="Sprite2D" unique_id=1414560529]
+scale = Vector2(0.2, 0.2)
+script = ExtResource("1_6e2gq")
+
+[node name="treeL1" type="Node2D" parent="." unique_id=868293788]
+visible = false
+
+[node name="Sprite2D" type="Sprite2D" parent="treeL1" unique_id=1684244596]
+texture = ExtResource("1_e4ofl")
+
+[node name="Sprite2D2" type="Sprite2D" parent="treeL1" unique_id=1396596129]
+position = Vector2(4.7683716e-07, -115)
+texture = ExtResource("2_6e2gq")
+
+[node name="treeL2" type="Node2D" parent="." unique_id=616661231]
+visible = false
+
+[node name="Sprite2D" type="Sprite2D" parent="treeL2" unique_id=1628707501]
+texture = ExtResource("1_e4ofl")
+
+[node name="Sprite2D3" type="Sprite2D" parent="treeL2" unique_id=2112957325]
+position = Vector2(0, -114.99999)
+texture = ExtResource("1_e4ofl")
+
+[node name="Sprite2D2" type="Sprite2D" parent="treeL2" unique_id=720503499]
+position = Vector2(2.842171e-14, -244.99998)
+texture = ExtResource("2_6e2gq")
+
+[node name="Sprite2D4" type="Sprite2D" parent="treeL2" unique_id=43887388]
+position = Vector2(130, -245)
+texture = ExtResource("2_6e2gq")
+
+[node name="Sprite2D5" type="Sprite2D" parent="treeL2" unique_id=1427899840]
+position = Vector2(-129.99997, -245)
+texture = ExtResource("2_6e2gq")
+
+[node name="Sprite2D6" type="Sprite2D" parent="treeL2" unique_id=1141677821]
+position = Vector2(4.9999847, -375)
+texture = ExtResource("2_6e2gq")
+
+[node name="treeL3" type="Node2D" parent="." unique_id=314014879]
+visible = false
+
+[node name="Sprite2D" type="Sprite2D" parent="treeL3" unique_id=1896697461]
+texture = ExtResource("1_e4ofl")
+
+[node name="Sprite2D3" type="Sprite2D" parent="treeL3" unique_id=471444446]
+position = Vector2(0, -114.99999)
+texture = ExtResource("1_e4ofl")
+
+[node name="Sprite2D7" type="Sprite2D" parent="treeL3" unique_id=1995317095]
+position = Vector2(0, -245)
+texture = ExtResource("1_e4ofl")
+
+[node name="Sprite2D8" type="Sprite2D" parent="treeL3" unique_id=1323259320]
+position = Vector2(0, -375)
+texture = ExtResource("1_e4ofl")
+
+[node name="Sprite2D2" type="Sprite2D" parent="treeL3" unique_id=951161298]
+position = Vector2(4.7683716e-07, -505)
+texture = ExtResource("2_6e2gq")
+
+[node name="Sprite2D4" type="Sprite2D" parent="treeL3" unique_id=1050795576]
+position = Vector2(129.99998, -505)
+texture = ExtResource("2_6e2gq")
+
+[node name="Sprite2D5" type="Sprite2D" parent="treeL3" unique_id=855692574]
+position = Vector2(-124.999985, -505)
+texture = ExtResource("2_6e2gq")
+
+[node name="Sprite2D6" type="Sprite2D" parent="treeL3" unique_id=93217316]
+position = Vector2(-125, -630)
+texture = ExtResource("2_6e2gq")
+
+[node name="Sprite2D9" type="Sprite2D" parent="treeL3" unique_id=1707685444]
+position = Vector2(4.9999847, -630)
+texture = ExtResource("2_6e2gq")
+
+[node name="Sprite2D10" type="Sprite2D" parent="treeL3" unique_id=1226104463]
+position = Vector2(134.99998, -630)
+texture = ExtResource("2_6e2gq")
+
+[node name="Sprite2D11" type="Sprite2D" parent="treeL3" unique_id=952994144]
+position = Vector2(5, -760)
+texture = ExtResource("2_6e2gq")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1296536234 groups=["block", "plant"]]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=299379339]
+position = Vector2(-4.7683698e-06, -57.499966)
+scale = Vector2(0.9999997, 0.9999997)
+shape = SubResource("RectangleShape2D_tvkj5")
+
+[node name="TimerGettingHit" type="Timer" parent="." unique_id=1942299396]

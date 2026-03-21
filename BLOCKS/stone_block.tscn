@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://dxl2437d0xhrs"]
+
+[ext_resource type="PackedScene" uid="uid://cpkpg5t0tko8k" path="res://BLOCKS/dirt_block.tscn" id="1_43x3a"]
+[ext_resource type="Texture2D" uid="uid://bruotx7uu5ft" path="res://art/kenney_voxel-pack/PNG/Tiles/stone.png" id="2_sfmub"]
+
+[node name="stoneBlock" unique_id=557072229 instance=ExtResource("1_43x3a")]
+texture = ExtResource("2_sfmub")
+type_of_block = "stone"
+
+[node name="dirt" parent="." index="2" unique_id=1625571697]
+visible = false
+
+[node name="grass" parent="." index="3" unique_id=147343799]
+visible = false

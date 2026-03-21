@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://d0vhg6t25l4tf"]
+
+[ext_resource type="PackedScene" uid="uid://cpkpg5t0tko8k" path="res://BLOCKS/dirt_block.tscn" id="1_54huf"]
+[ext_resource type="Texture2D" uid="uid://bj6e73i1ov3w7" path="res://art/kenney_voxel-pack/PNG/Tiles/stone_coal_alt.png" id="2_nn8cl"]
+
+[node name="coalBlock" unique_id=557072229 instance=ExtResource("1_54huf")]
+texture = ExtResource("2_nn8cl")
+type_of_block = "coal"
+
+[node name="dirt" parent="." index="2" unique_id=1625571697]
+visible = false
+
+[node name="grass" parent="." index="3" unique_id=147343799]
+visible = false

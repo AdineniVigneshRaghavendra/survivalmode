@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://ci18ogcls48c1"]
+
+[ext_resource type="PackedScene" uid="uid://cpkpg5t0tko8k" path="res://BLOCKS/dirt_block.tscn" id="1_yfhcd"]
+[ext_resource type="Texture2D" uid="uid://bx6tdlbooxom" path="res://art/kenney_voxel-pack/PNG/Tiles/stone_diamond.png" id="2_00vfi"]
+
+[node name="diamondBlock" unique_id=557072229 instance=ExtResource("1_yfhcd")]
+texture = ExtResource("2_00vfi")
+type_of_block = "diamond"
+
+[node name="dirt" parent="." index="2" unique_id=1625571697]
+visible = false
+
+[node name="grass" parent="." index="3" unique_id=147343799]
+visible = false

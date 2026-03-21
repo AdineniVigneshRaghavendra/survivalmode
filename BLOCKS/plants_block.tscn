@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://b1m8046bsbtum"]
+
+[ext_resource type="PackedScene" uid="uid://cpkpg5t0tko8k" path="res://BLOCKS/dirt_block.tscn" id="1_ssxqh"]
+[ext_resource type="Texture2D" uid="uid://bs726w8un41la" path="res://art/kenney_voxel-pack/PNG/Tiles/grass4.png" id="2_qgotd"]
+
+[node name="plantsBlock" unique_id=557072229 instance=ExtResource("1_ssxqh")]
+texture = ExtResource("2_qgotd")
+type_of_block = "plant"
+
+[node name="Area2D" parent="." index="0" unique_id=1194433026 groups=["plant"]]
+
+[node name="dirt" parent="." index="2" unique_id=1625571697]
+visible = false
+
+[node name="grass" parent="." index="3" unique_id=147343799]
+visible = false

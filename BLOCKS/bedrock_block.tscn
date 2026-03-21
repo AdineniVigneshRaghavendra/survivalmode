@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://dwmd04weyo5wh"]
+
+[ext_resource type="PackedScene" uid="uid://cpkpg5t0tko8k" path="res://BLOCKS/dirt_block.tscn" id="1_bwbrd"]
+[ext_resource type="Texture2D" uid="uid://cnxblycsxnvfd" path="res://art/kenney_voxel-pack/PNG/Tiles/greystone.png" id="2_n3726"]
+
+[node name="bedrock_block" unique_id=557072229 instance=ExtResource("1_bwbrd")]
+texture = ExtResource("2_n3726")
+type_of_block = "bedrock"
+
+[node name="dirt" parent="." index="2" unique_id=1625571697]
+visible = false
+
+[node name="grass" parent="." index="3" unique_id=147343799]
+visible = false
