@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://b43kg0r80t82k" path="res://world.gd" id="1_nnsk1"]
 [ext_resource type="Texture2D" uid="uid://t7w0uubfgmml" path="res://art/kenney_voxel-pack/PNG/Other/skybox_bottom.png" id="2_rwgxs"]
 [ext_resource type="Texture2D" uid="uid://bwitoklwbmo72" path="res://art/kenney_voxel-pack/Spritesheets/spritesheet_tiles.png" id="3_4wyf3"]
+[ext_resource type="Script" uid="uid://cme8syrl14dmn" path="res://scenes/earth.gd" id="4_k0juu"]
 
 [sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_4wyf3"]
 light_mode = 2
@@ -45,6 +46,7 @@ tile_map_data = PackedByteArray("AAAAAAAAAAAHAAUAAAAAAAEAAAAHAAUAAAAAAAIAAAAHAAU
 tile_set = SubResource("TileSet_k0juu")
 
 [node name="Earth" type="Node2D" parent="." unique_id=541738548]
+script = ExtResource("4_k0juu")
 
 [node name="CanvasModulate" type="CanvasModulate" parent="." unique_id=953026589]
 color = Color(0, 0, 0, 1)

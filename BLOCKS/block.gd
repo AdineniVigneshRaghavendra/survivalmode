@@ -66,14 +66,6 @@ func _on_timer_getting_hit_timeout():
 			if block[0] == global_position:
 				global.world_map_array.remove_at(current_one)
 		var new_resource
-		if type_of_block == "true":
-			var i = 1
-			while i < 3:
-				new_resource = wood_resource.instantiate()
-				add_sibling(new_resource)
-				new_resource.global_position = global_position
-				i += 1
-			queue_free()
 		if type_of_block == "dirt":
 			new_resource == dirt_resource.instantiate()
 		if type_of_block == "stone":
@@ -107,6 +99,9 @@ func removed_saved_chest():
 
 
 func _on_area_2d_area_exited(area):
+	if area.is_in_group("hitting"):
+		$TimerGettingHit.stop()
+		$TimerGettingHit.wait_time = block_health
 	if area.is_in_group("none"):
 		$TimerGettingHit.stop()
 		$TimerGettingHit.wait_time = block_health
