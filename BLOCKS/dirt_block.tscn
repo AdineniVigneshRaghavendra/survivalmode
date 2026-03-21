@@ -1,0 +1,56 @@
+[gd_scene format=3 uid="uid://cpkpg5t0tko8k"]
+
+[ext_resource type="Texture2D" uid="uid://bo0bdg2xbbo3n" path="res://art/kenney_voxel-pack/PNG/Tiles/dirt.png" id="1_u2fld"]
+[ext_resource type="Texture2D" uid="uid://dp2nqay5hp6t" path="res://art/kenney_voxel-pack/PNG/Tiles/dirt_grass.png" id="2_57hdv"]
+[ext_resource type="Script" uid="uid://cj3252e0040uk" path="res://BLOCKS/block.gd" id="2_54842"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_54842"]
+size = Vector2(130, 130)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_gib74"]
+size = Vector2(90, 40.000008)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_rbutj"]
+size = Vector2(130, 130)
+
+[node name="dirtBlock" type="Sprite2D" unique_id=557072229 groups=["block"]]
+texture_filter = 1
+scale = Vector2(0.2, 0.2)
+texture = ExtResource("1_u2fld")
+script = ExtResource("2_54842")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1194433026 groups=["block"]]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=560319967]
+position = Vector2(-7.152556e-06, 7.152556e-06)
+scale = Vector2(0.9999998, 0.9999998)
+shape = SubResource("RectangleShape2D_54842")
+
+[node name="Area2DAboveDirt" type="Area2D" parent="." unique_id=713972157]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2DAboveDirt" unique_id=191706654]
+position = Vector2(1.92593e-34, -90.000015)
+scale = Vector2(0.99999976, 0.99999976)
+shape = SubResource("RectangleShape2D_gib74")
+
+[node name="dirt" type="Sprite2D" parent="." unique_id=1625571697]
+texture = ExtResource("1_u2fld")
+
+[node name="grass" type="Sprite2D" parent="." unique_id=147343799]
+texture = ExtResource("2_57hdv")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1467819764]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=1662656416]
+position = Vector2(-7.152556e-06, 7.152556e-06)
+scale = Vector2(0.9999998, 0.9999998)
+shape = SubResource("RectangleShape2D_rbutj")
+
+[node name="TimerGettingHit" type="Timer" parent="." unique_id=865791761]
+wait_time = 3.0
+one_shot = true
+
+[connection signal="area_entered" from="Area2D" to="." method="_on_area_2d_area_entered"]
+[connection signal="area_entered" from="Area2DAboveDirt" to="." method="_on_area_2d_above_dirt_area_entered"]
+[connection signal="area_exited" from="Area2DAboveDirt" to="." method="_on_area_2d_above_dirt_area_exited"]
+[connection signal="timeout" from="TimerGettingHit" to="." method="_on_timer_getting_hit_timeout"]
